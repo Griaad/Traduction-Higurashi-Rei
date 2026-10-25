@@ -1888,14 +1888,14 @@ void main()
 	OutputLine(NULL, "その運命はどうせ覆せない。",
 		   NULL, " Leur mort était inéluctable.", Line_WaitForInput);
 	OutputLine(NULL, "それに元々反りが合わないなら、いなくなってもどうでもいいや…。",
-		   NULL, " And besides, we could never get along in the first place, so it didn't matter if they died...", GetGlobalFlag(GLinemodeSp));
+		   NULL, " De toute manière, nous ne pouvions pas nous supporter, alors leur mort m'importait peu....", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　そんな考えが重なっていき、両親への関心がなくなり、",
-		   NULL, "As thoughts like those overlapped, maybe my concern with my parents had waned...", Line_WaitForInput);
+		   NULL, "C'est peut-être cette manière de voir les choses qui a fini par me détacher de mes parents...", Line_WaitForInput);
 	OutputLine(NULL, "……ますますに両親と私の心がすれ違って、",
-		   NULL, " our hearts had steadily lost their connection...", Line_WaitForInput);
+		   NULL, " Nos cœurs perdirent petit à petit le lien qui les unissait....", Line_WaitForInput);
 	OutputLine(NULL, "……ますます悪循環に陥っていったのかもしれない。",
 		   NULL, " and the situation had steadily worsened.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
