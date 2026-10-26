@@ -1897,95 +1897,95 @@ void main()
 	OutputLine(NULL, "……ますますに両親と私の心がすれ違って、",
 		   NULL, " Nos cœurs perdirent petit à petit le lien qui les unissait....", Line_WaitForInput);
 	OutputLine(NULL, "……ますます悪循環に陥っていったのかもしれない。",
-		   NULL, " and the situation had steadily worsened.", GetGlobalFlag(GLinemodeSp));
+		   NULL, " et notre relation n'a jamais cessé de se dégrader.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode) == 0) { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　私はこの世界に得るものなど何もないと思ってきたが、……そんなことに気付かされるとは想像もしなかった。",
-		   NULL, "Before now, I hadn't thought I could gain anything from this world... Not once did I think it would make me realize something like that.", Line_Normal);
+		   NULL, "J'ai cru jusqu'à maintenant que ce monde n'avait rien de bon à m'offrir.... Jamais je n'aurais imaginé que c'est ce monde qui me ferait ouvrir les yeux.", Line_Normal);
 	ClearMessage();
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　…こんな母なら、",
-		   NULL, "...With a mother like this......", Line_ContinueAfterTyping);
+		   NULL, "...Avec une mère de ce genre......", Line_ContinueAfterTyping);
 	Wait( 1000 );
 	OutputLine(NULL, "………一緒に過ごすのも、温かで楽しいかもしれない。",
-		   NULL, " ......Maybe spending time with her would be warm. It would be fun.", GetGlobalFlag(GLinemodeSp));
+		   NULL, " ......Passer du temps en sa compagnie pourrait être réconfortant. Ouais, ça pourrait être sympa.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode) == 0) { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　そうだ…。",
-		   NULL, "That's right...", Line_WaitForInput);
+		   NULL, "C'est ça...", Line_WaitForInput);
 	OutputLine(NULL, "私が母親の温かさを拒絶したのは、",
-		   NULL, " The reason I rejected my mother's warmth......", Line_ContinueAfterTyping);
+		   NULL, " La raison pour laquelle j'ai si longtemps rejeté l'amour de ma mère......", Line_ContinueAfterTyping);
 	Wait( 800 );
 	OutputLine(NULL, "………死別する悲しさを和らげたかったからかもしれない。",
-		   NULL, " Maybe it was because I wanted to soften the sadness I felt at her death.", GetGlobalFlag(GLinemodeSp));
+		   NULL, " Peut-être était-ce parce que j'essayais d'atténuer la tristesse que je ressentais à sa mort.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode) == 0) { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　…昭和５６年の運命が変えられないなら、母を嫌いになればいい。",
-		   NULL, "...If I couldn't change the fate she met in 1981, then she might as well hate me.", Line_WaitForInput);
+		   NULL, "...Puisqu'il m'est impossible de modifier le sort qui l'attend en 1981, autant la détester.", Line_WaitForInput);
 	OutputLine(NULL, "………そんな考えが根底にあったのだろうか…。",
-		   NULL, " ......Was that the idea at the root of it all...?", Line_Normal);
+		   NULL, " ......C'était ça l'idée...?", Line_Normal);
 	ClearMessage();
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　この世界の母は、昭和５６年を過ぎてもいなくならない。",
-		   NULL, "In this world, my mother hadn't died in 1981.", Line_WaitForInput);
+		   NULL, "Dans ce monde, ma mère n'est pas morte en 1981.", Line_WaitForInput);
 	OutputLine(NULL, "…これからもずっとここに居てくれる…。",
-		   NULL, " ...She would stay here for a long time to come...", GetGlobalFlag(GLinemodeSp));
+		   NULL, " ...Elle restera en vie encore un long moment....", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode) == 0) { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　……古手梨花を、…少しだけ羨ましいと思う。",
-		   NULL, "...I felt... just a little jealous of Rika Furude.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "...J'étais... un petit peu jalouse de Rika Furude.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　そして、……この世界の「私」を、…古手梨花に返してあげたい気持ちにも駆られる。",
-		   NULL, "And...... I was stricken with the desire... to return this world's \"me\" to her.", Line_Normal);
+		   NULL, "Et puis......  j'eus aussi la forte envie de... rendre le \"moi\" de ce monde à Rika Furude.", Line_Normal);
 	ClearMessage();
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　…元の世界とこの世界はあまりに違う。",
-		   NULL, "...This world was so different than my previous one.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "...Ce monde était si différent du miens.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　圭一がいない。",
-		   NULL, "Keiichi wasn't here.", Line_WaitForInput);
+		   NULL, "Keiichi n'était pas là.", Line_WaitForInput);
 	OutputLine(NULL, "詩音がいない。",
-		   NULL, " Shion wasn't here.", Line_WaitForInput);
+		   NULL, " Shion n'était pas là.", Line_WaitForInput);
 	OutputLine(NULL, "羽入がいない。",
-		   NULL, " Hanyû wasn't here.", GetGlobalFlag(GLinemodeSp));
+		   NULL, " Hanyû n'était pas là.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　でもその代わり、悟史がいて、両親がいる。",
-		   NULL, "But in exchange, Satoshi and my parents were here.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "Mais en échange, Satoshi et mes parents étaient présents.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　部活はなかった。",
-		   NULL, "There was no club.", Line_WaitForInput);
+		   NULL, "Le club n'existait pas.", Line_WaitForInput);
 	OutputLine(NULL, "でも、これから生まれる。",
-		   NULL, " But there would be one soon.", GetGlobalFlag(GLinemodeSp));
+		   NULL, " Mais il sera très bientôt créé.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　沙都子が親友ではなかった。",
-		   NULL, "Satoko wasn't my best friend.", Line_WaitForInput);
+		   NULL, "Satoko n'était pas ma meilleure amie.", Line_WaitForInput);
 	OutputLine(NULL, "でも、これからなることもできる。",
-		   NULL, " But she could be in the future.", GetGlobalFlag(GLinemodeSp));
+		   NULL, " Mais elle pourrait le devenir dans le futur.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode) == 0) { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
