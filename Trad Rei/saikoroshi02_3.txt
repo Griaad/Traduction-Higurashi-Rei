@@ -935,7 +935,7 @@ void main()
 		   NULL, "\"Oui.", Line_WaitForInput);
 	ModPlayVoiceLS(4, 2, "ps3/s15/02/ds42020096", 128, TRUE);
 	OutputLine(NULL, "元の世界へ戻ることって、誰もが望むことだと思うけど、…それって、ゼッタイデキナイコトだと思うの。」",
-		   NULL, " Je pense que tout le monde souhaite retourner dans cet ancien monde... mais je crois que c'est tout bonnement impossible.\"", Line_Normal);
+		   NULL, " Je pense que tout le monde souhaite retourner dans cet ancien monde... mais ça m'a l'air tout bonnement impossible.\"", Line_Normal);
 	ClearMessage();
 	//;＜レナ
 
