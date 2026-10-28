@@ -1763,7 +1763,7 @@ void main()
 	OutputLine(NULL, "母に自慢したくて。",
 		   NULL, " J'avais envie de m'en vanter.", Line_WaitForInput);
 	OutputLine(NULL, "…娘に包丁の使い方を教えたいという、母の気持ちを踏みにじってしまったのかもしれない。",
-		   NULL, " ...But that might have trampled over her feelings, her want to teach her daughter how to use a knife.", Line_Normal);
+		   NULL, " ...Mais je ne pouvais pas lui faire ça, elle qui voulait tant apprendre à sa fille comment se servir d'un couteau.", Line_Normal);
 	ClearMessage();
 
 	DrawScene( "bg/sora", 1300 );
@@ -1778,7 +1778,7 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　だから子は、親が自分より長い人生で学んだことを尊敬する。",
-		   NULL, "So children respect the things their parents have learned from having lived longer than them.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "C'est pour cette raison que les enfants admirent le savoir qu'ont acquis leurs parents au cours de leur longue vie.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
@@ -1802,7 +1802,7 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　……私に、母を人生の先輩として敬おうという気持ちがなければ、母とて人生の先輩として振舞おうという気持ちがなくなる。",
-		   NULL, "...If I didn't feel like respecting her as my senior in life, she wouldn't feel like she needed to act as one, either.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "...Comme je ne la vois pas comme une figure maternelle, il est normal qu'elle ne se sente pas obligée de jouer ce rôle.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode) == 0) { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
@@ -1814,7 +1814,7 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　私がもっと娘らしく、無知を装い子供らしさを弁えていれば、…母との関係はこんなにも穏やかだったのかもしれない。",
-		   NULL, "If I had acted more like a daughter and pretended to be an ignorant child when I needed to be... maybe my relationship with her would have been more peaceful, like this.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "Si je jouais plus comme une enfant ignare quand il le fallait... peut-être que notre relation serait plus paisible, comme maintenant.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode) == 0) { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
@@ -1825,7 +1825,7 @@ void main()
 	OutputLine(NULL, "百年を生きた魔女の母ではない。",
 		   NULL, " Non celle d'une sorcière centenaire.", Line_WaitForInput);
 	OutputLine(NULL, "「私」に冷たいのは、考えれば当然のことだったのだ。",
-		   NULL, " Thinking about it made it seem obvious she'd be cold to \"me.\"", Line_Normal);
+		   NULL, " Plutôt logique qu'elle soit froide avec \"moi.\"", Line_Normal);
 	ClearMessage();
 
 	DrawScene( "white", 600 );
@@ -1834,7 +1834,7 @@ void main()
 	if (GetGlobalFlag(GADVMode)) { OutputLine("<color=#f5e6d3>梨花の母</color>", NULL, "<color=#f5e6d3>Mère de Rika</color>", NULL, Line_ContinueAfterTyping); }
 	ModPlayVoiceLS(4, 0, "ps3/s15/00/ds42220020", 128, TRUE);
 	OutputLine(NULL, "「ね、こうして煮えにくいものから順番にお鍋に入れていくのよ。」",
-		   NULL, "\"So first we put the ones in the pot that take the longest to cook.\"", GetGlobalFlag(GLinemodeSp));
+		   NULL, "\"On commence d'abord par mettre dans la casserole les ingrédients qui prennent le plus de temps à cuire.\"", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLine("<color=#6972c1>梨花</color>", NULL, "<color=#6972c1>Rika</color>", NULL, Line_ContinueAfterTyping); }
@@ -1992,29 +1992,29 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　元の世界とこの世界を天秤にかけるが、",
-		   NULL, "I could weigh my previous world and this one on the scales...", Line_ContinueAfterTyping);
+		   NULL, "Je pourrais placer ce monde et l'ancien sur une balance...", Line_ContinueAfterTyping);
 	Wait( 800 );
 	OutputLine(NULL, "……どちらに傾くか、わからなかった。",
-		   NULL, " but I wouldn't know which way it would tip.", Line_Normal);
+		   NULL, " mais je serais incapable de dire de quel côté elle pencherait.", Line_Normal);
 	ClearMessage();
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　………私はその判断を羽入に委ねることにする。",
-		   NULL, "......I decided to leave this decision up to Hanyû.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "......J'ai décidé que la décision finale reviendrait à Hanyû.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode) == 0) { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　そう。",
-		   NULL, "Yes.", Line_WaitForInput);
+		   NULL, "Ouais.", Line_WaitForInput);
 	OutputLine(NULL, "私の運命は私だけのものじゃない。",
-		   NULL, " My destiny wasn't mine alone.", GetGlobalFlag(GLinemodeSp));
+		   NULL, " Ce futur n'était pas seulement le mien.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　…羽入にとっての運命でもある。",
-		   NULL, "...It was Hanyû's destiny too.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "...Mais celui d'Hanyu aussi.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode) == 0) { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
@@ -2073,28 +2073,28 @@ void main()
 	if (GetGlobalFlag(GADVMode)) { OutputLine("<color=#f5e6d3>梨花の母</color>", NULL, "<color=#f5e6d3>Mère de Rika</color>", NULL, Line_ContinueAfterTyping); }
 	ModPlayVoiceLS(4, 0, "ps3/s15/00/ds42220024", 128, TRUE);
 	OutputLine(NULL, "「梨花はみんなのお皿にごはんを盛り付けてちょうだい。",
-		   NULL, "\"Rika, put the rice on everyone's plates, please.", Line_WaitForInput);
+		   NULL, "\"Rika, tu peux servir le riz dans les assiettes de tout le monde, s'il te plaît.", Line_WaitForInput);
 	ModPlayVoiceLS(4, 0, "ps3/s15/00/ds42220025", 128, TRUE);
 	OutputLine(NULL, "できる？」",
-		   NULL, " Can you do that?\"", GetGlobalFlag(GLinemodeSp));
+		   NULL, " T'en es capable ?\"", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLine("<color=#6972c1>梨花</color>", NULL, "<color=#6972c1>Rika</color>", NULL, Line_ContinueAfterTyping); }
 	ModPlayVoiceLS(4, 5, "ps3/s15/05/ds42050409", 128, TRUE);
 	OutputLine(NULL, "「うん。",
-		   NULL, "\"Yep.", Line_WaitForInput);
+		   NULL, "\"Oui.", Line_WaitForInput);
 	ModPlayVoiceLS(4, 5, "ps3/s15/05/ds42050410", 128, TRUE);
 	OutputLine(NULL, "できますです。」",
-		   NULL, " I can.\"", GetGlobalFlag(GLinemodeSp));
+		   NULL, " Je peux.\"", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　そんなことできないはずないだろ、ばぁか、と。",
-		   NULL, "Of course I can do that, idiot...", Line_WaitForInput);
+		   NULL, "Bien sûr que j'en suis capable, connasse...", Line_WaitForInput);
 	OutputLine(NULL, "かつては何度も思った。",
-		   NULL, " is something I'd thought many times before.", Line_WaitForInput);
+		   NULL, " est quelque chose que j'aurais pensé autrefois.", Line_WaitForInput);
 	OutputLine(NULL, "…でも、思わない。",
-		   NULL, " ...But this time, I didn't.", Line_Normal);
+		   NULL, " ...Mais pas ce coup-ci.", Line_Normal);
 	ClearMessage();
 
 	DrawSceneWithMask( "bg/hu_ima", "effect/up", 0, 0, 1300 );
@@ -2135,7 +2135,7 @@ void main()
 	if (GetGlobalFlag(GADVMode)) { OutputLine("<color=#6972c1>梨花</color>", NULL, "<color=#6972c1>Rika</color>", NULL, Line_ContinueAfterTyping); }
 	ModPlayVoiceLS(4, 5, "ps3/s15/05/ds42050411", 128, TRUE);
 	OutputLine(NULL, "「みー☆」",
-		   NULL, "\"Meep☆.\"", Line_Normal);
+		   NULL, "\"Éhhééé ☆.\"", Line_Normal);
 	ClearMessage();
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
