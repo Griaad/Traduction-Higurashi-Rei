@@ -1843,7 +1843,7 @@ void main()
 		   NULL, "\"D'accord.", Line_WaitForInput);
 	ModPlayVoiceLS(4, 5, "ps3/s15/05/ds42050406", 128, TRUE);
 	OutputLine(NULL, "…………玉ねぎはいつ入れるの…？」",
-		   NULL, " ......C'est quand qu'on ajoute les onions...?\"", GetGlobalFlag(GLinemodeSp));
+		   NULL, " ......C'est quand qu'on ajoute les oignons...?\"", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLine("<color=#f5e6d3>梨花の母</color>", NULL, "<color=#f5e6d3>Mère de Rika</color>", NULL, Line_ContinueAfterTyping); }
@@ -1893,7 +1893,7 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　そんな考えが重なっていき、両親への関心がなくなり、",
-		   NULL, "C'est peut-être cette manière de voir les choses qui a fini par me détacher de mes parents...", Line_WaitForInput);
+		   NULL, "C'est peut-être cette façon de voir les choses qui a fini par me détacher de mes parents...", Line_WaitForInput);
 	OutputLine(NULL, "……ますますに両親と私の心がすれ違って、",
 		   NULL, " Nos cœurs perdirent petit à petit le lien qui les unissait....", Line_WaitForInput);
 	OutputLine(NULL, "……ますます悪循環に陥っていったのかもしれない。",
@@ -2014,31 +2014,31 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　…羽入にとっての運命でもある。",
-		   NULL, "...Mais celui d'Hanyu aussi.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "...Mais celui d'Hanyû aussi.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode) == 0) { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　どちらを選ぶにせよ、羽入の相談なくして決めてはならないのだ。",
-		   NULL, "Whichever I chose, I would have to talk to Hanyû before making my final decision.", Line_Normal);
+		   NULL, "Quel que soit mon avis, je devais me concerter avec Hanyû avant de prendre ma décision.", Line_Normal);
 	ClearMessage();
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　羽入が私に力を貸してくれたから、元の世界もこの世界もある。",
-		   NULL, "This multiple world concept was something I only had because Hanyû had lent me her power.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "Après tout, c'est grâce à son pouvoir si j'ai conscience de l'existence de tous ces mondes.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode) == 0) { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　もし羽入が力を貸してくれなかったら、……一番最初の世界でおしまい。",
-		   NULL, "If Hanyû had never given it to me... it would have been over from the very start.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "Sans elle...tout aurait pris fin dès le début.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　鷹野に腹を割かれてジ・エンドなのだから。",
-		   NULL, "Takano would have sliced open my belly, and that would have been it.", Line_Normal);
+		   NULL, "Takano aurait mis fin à ma vie en m'éventrant, et fin de l'histoire.", Line_Normal);
 	ClearMessage();
 
 	DisableWindow();
@@ -2047,27 +2047,27 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　カレー鍋に蓋をし、あとはコトコト煮込む。",
-		   NULL, "We put the lid on the curry, so now it just had to simmer.", Line_Normal);
+		   NULL, "Nous posions le couvercle sur le curry, il n'y avait plus qu'à laisser mijoter maintenant.", Line_Normal);
 	ClearMessage();
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　その間に父が帰ってきて、私たちがふたりで作ったカレーをとても楽しみにしてくれた。",
-		   NULL, "My father returned in the meantime, and really enjoyed seeing us making curry together.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "Entre-temps, mon père est rentré et a été ravi de nous voir préparer le repas ensemble.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　それから母に促され、食器の配膳をした。",
-		   NULL, "Then, at my mother's suggestion, he set the table.", Line_Normal);
+		   NULL, "Ensuite, à la demande de ma mère, il mit la table.", Line_Normal);
 	ClearMessage();
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　…普段の昭和５６年なら、母に何かを命じられるのはとても煩わしい。",
-		   NULL, "...In any normal 1981, he really hated it when my mother told him to do anything.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "...En temps normal, en 1981, mon père détestait que ma mère lui dise quoi faire.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　……でも、この世界の母に言われるのはちっとも苦ではなかった。",
-		   NULL, "...But he wasn't troubled at all at the prospect in this world.", Line_Normal);
+		   NULL, "...Mais, dans ce monde, ça n'avait pas l'air de le déranger.", Line_Normal);
 	ClearMessage();
 
 	if (GetGlobalFlag(GADVMode)) { OutputLine("<color=#f5e6d3>梨花の母</color>", NULL, "<color=#f5e6d3>Mère de Rika</color>", NULL, Line_ContinueAfterTyping); }
