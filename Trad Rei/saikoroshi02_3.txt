@@ -2038,7 +2038,7 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　鷹野に腹を割かれてジ・エンドなのだから。",
-		   NULL, "Takano aurait mis fin à ma vie en m'éventrant, et fin de l'histoire.", Line_Normal);
+		   NULL, "Takano m'aurait tué en m'éventrant, et fin de l'histoire.", Line_Normal);
 	ClearMessage();
 
 	DisableWindow();
@@ -2094,19 +2094,19 @@ void main()
 	OutputLine(NULL, "かつては何度も思った。",
 		   NULL, " est quelque chose que j'aurais pensé autrefois.", Line_WaitForInput);
 	OutputLine(NULL, "…でも、思わない。",
-		   NULL, " ...Mais pas ce coup-ci.", Line_Normal);
+		   NULL, " ...Mais pas cette fois-ci.", Line_Normal);
 	ClearMessage();
 
 	DrawSceneWithMask( "bg/hu_ima", "effect/up", 0, 0, 1300 );
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　私は温かな湯気を上げる炊飯釜を開け、ごはんを盛り付けた。",
-		   NULL, "I opened the warm, steaming rice cooker and plated the rice.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "J'ouvris l'autocuiseur encore brûlant, puis je servis le riz.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　母は熱々のカレー鍋を持ってくると、それをみんなのお皿に分けてくれる。",
-		   NULL, "My mother brought the piping hot curry pot over and split it among everyone's plates.", Line_Normal);
+		   NULL, "Ma mère, quant à elle, s'occupa de placer le curry, encore fumant, dans les assiettes de chacun.", Line_Normal);
 	ClearMessage();
 
 	PlayBGM( 1, "yoru", 120, 0 );
@@ -2120,13 +2120,13 @@ void main()
 		   NULL, " Rika served the rice, and Mom made the curry.", Line_WaitForInput);
 	ModPlayVoiceLS(4, 0, "ps3/s15/00/vt4c_rikaf2006", 128, TRUE);
 	OutputLine(NULL, "おいしそうだ！」",
-		   NULL, " It looks delicious!\"", GetGlobalFlag(GLinemodeSp));
+		   NULL, " Ça a l'air délicieux !\", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLine("<color=#f5e6d3>梨花の母</color>", NULL, "<color=#f5e6d3>Mère de Rika</color>", NULL, Line_ContinueAfterTyping); }
 	ModPlayVoiceLS(4, 0, "ps3/s15/00/ds42220026", 128, TRUE);
 	OutputLine(NULL, "「違うわよー、ねぇ？",
-		   NULL, "\"Oh, that isn't right.", Line_WaitForInput);
+		   NULL, "\"Oh, ce n'est pas tout à fait exact.", Line_WaitForInput);
 	ModPlayVoiceLS(4, 0, "ps3/s15/00/ds42220027", 128, TRUE);
 	OutputLine(NULL, "　カレーも梨花と一緒に作ったのに失礼なお父さんねぇ？」",
 		   NULL, " You made the curry with me, while your father did nothing!\"", GetGlobalFlag(GLinemodeSp));
