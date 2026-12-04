@@ -2101,7 +2101,7 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　私は温かな湯気を上げる炊飯釜を開け、ごはんを盛り付けた。",
-		   NULL, "J'ouvris l'autocuiseur encore brûlant, puis je servis le riz.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "J'ouvris l'autocuiseur d'où jaillissait de la vapeur chaude, puis je servis le riz.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
@@ -2114,10 +2114,10 @@ void main()
 	if (GetGlobalFlag(GADVMode)) { OutputLine("<color=#f5e6d3>梨花の父</color>", NULL, "<color=#f5e6d3>Rika's dad</color>", NULL, Line_ContinueAfterTyping); }
 	ModPlayVoiceLS(4, 0, "ps3/s15/00/vt4c_rikaf2004", 128, TRUE);
 	OutputLine(NULL, "「おー、すごいね。",
-		   NULL, "\"Wow, that's good.", Line_WaitForInput);
+		   NULL, "\"Ouah, ça fait plaisir à voir.", Line_WaitForInput);
 	ModPlayVoiceLS(4, 0, "ps3/s15/00/vt4c_rikaf2005", 128, TRUE);
 	OutputLine(NULL, "梨花が盛り付けたご飯に、母さんが作ってくれたカレーか。",
-		   NULL, " Rika served the rice, and Mom made the curry.", Line_WaitForInput);
+		   NULL, " Du riz servi par Rika, accompagné du curry cuisiné par Maman.", Line_WaitForInput);
 	ModPlayVoiceLS(4, 0, "ps3/s15/00/vt4c_rikaf2006", 128, TRUE);
 	OutputLine(NULL, "おいしそうだ！」",
 		   NULL, " Ça a l'air délicieux !\", GetGlobalFlag(GLinemodeSp));
@@ -2129,7 +2129,7 @@ void main()
 		   NULL, "\"Oh, ce n'est pas tout à fait exact.", Line_WaitForInput);
 	ModPlayVoiceLS(4, 0, "ps3/s15/00/ds42220027", 128, TRUE);
 	OutputLine(NULL, "　カレーも梨花と一緒に作ったのに失礼なお父さんねぇ？」",
-		   NULL, " You made the curry with me, while your father did nothing!\"", GetGlobalFlag(GLinemodeSp));
+		   NULL, " Rika m'a beaucoup aidée à préparer ce curry, contrairement à son père qui n'a pas levé le petit doigt !\"", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLine("<color=#6972c1>梨花</color>", NULL, "<color=#6972c1>Rika</color>", NULL, Line_ContinueAfterTyping); }
@@ -2140,31 +2140,31 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　……………「私」を、引っ込める。",
-		   NULL, "............I peeled \"myself\" back.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "............Je \"me\" retirais de la discussion.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　古手梨花が「私」など不要だと叫ぶから、引っ込める。",
-		   NULL, "Furude Rika shouted that \"I\" wasn't needed, so I pulled back.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "Rika Furude me cria à l'oreille que \"ma\" présence était inutile, alors je me retirai.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　「私」は私を、古手梨花に返し、…心の底からこの一家団欒を楽しんだ。",
-		   NULL, "\"I\" withdrew inside Rika Furude... and she got to enjoy a family dinner from the bottom of her heart.", Line_Normal);
+		   NULL, "\"Je\" quittai Rika Furude... et la laissai apprécier son repas de famille du plus profond de son cœur.", Line_Normal);
 	ClearMessage();
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　歪なジャガイモが出てくると、微笑ましく笑いあった。",
-		   NULL, "When we saw the crooked potatoes, we all laughed pleasantly.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "À la vue des patates difformes, nous nous mîmes à rire joyeusement.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode) == 0) { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　「私」はジャガイモを無様に切ったりなどしない。",
-		   NULL, "\"I\" would never cut potatoes to be so ugly.", Line_WaitForInput);
+		   NULL, "Jamais \"je\" n'aurais coupé les pommes de terre aussi mal.", Line_WaitForInput);
 	OutputLine(NULL, "…でも、古手梨花はまだまだ下手くそだから、こういうこともある。",
-		   NULL, " ...But Rika Furude was still bad at this, so these things happened.", Line_Normal);
+		   NULL, " ...Mais bon, Rika Furude était encore une novice en cuisine, ce sont des choses qui arrivent.", Line_Normal);
 	ClearMessage();
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
