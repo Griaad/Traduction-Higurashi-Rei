@@ -2114,7 +2114,7 @@ void main()
 	if (GetGlobalFlag(GADVMode)) { OutputLine("<color=#f5e6d3>梨花の父</color>", NULL, "<color=#f5e6d3>Rika's dad</color>", NULL, Line_ContinueAfterTyping); }
 	ModPlayVoiceLS(4, 0, "ps3/s15/00/vt4c_rikaf2004", 128, TRUE);
 	OutputLine(NULL, "「おー、すごいね。",
-		   NULL, "\"Ouah, ça fait plaisir à voir.", Line_WaitForInput);
+		   NULL, "Ouah, ça fait plaisir à voir.", Line_WaitForInput);
 	ModPlayVoiceLS(4, 0, "ps3/s15/00/vt4c_rikaf2005", 128, TRUE);
 	OutputLine(NULL, "梨花が盛り付けたご飯に、母さんが作ってくれたカレーか。",
 		   NULL, " Du riz servi par Rika, accompagné du curry cuisiné par Maman.", Line_WaitForInput);
@@ -2164,7 +2164,7 @@ void main()
 	OutputLine(NULL, "　「私」はジャガイモを無様に切ったりなどしない。",
 		   NULL, "Jamais \"je\" n'aurais coupé les pommes de terre aussi mal.", Line_WaitForInput);
 	OutputLine(NULL, "…でも、古手梨花はまだまだ下手くそだから、こういうこともある。",
-		   NULL, " ...Mais bon, Rika Furude était encore une novice en cuisine, ce sont des choses qui arrivent.", Line_Normal);
+		   NULL, " ...Mais bon, Rika Furude était encore une novice en cuisine, ce sont alors des choses qui arrivent.", Line_Normal);
 	ClearMessage();
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
