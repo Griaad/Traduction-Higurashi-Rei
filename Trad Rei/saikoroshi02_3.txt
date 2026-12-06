@@ -2120,7 +2120,7 @@ void main()
 		   NULL, " Du riz servi par Rika, accompagné du curry cuisiné par Maman.", Line_WaitForInput);
 	ModPlayVoiceLS(4, 0, "ps3/s15/00/vt4c_rikaf2006", 128, TRUE);
 	OutputLine(NULL, "おいしそうだ！」",
-		   NULL, " Ça a l'air délicieux !\", GetGlobalFlag(GLinemodeSp));
+		   NULL, " Ça a l'air délicieux !", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLine("<color=#f5e6d3>梨花の母</color>", NULL, "<color=#f5e6d3>Mère de Rika</color>", NULL, Line_ContinueAfterTyping); }
